@@ -61,8 +61,7 @@ CONFIG = {
 
 - 跑官方样例：把 `use_sample=True`
 - 跑自己的切片：把 `use_sample=False`，然后填写 `wsi_path`
-- 切换基础模型：改 `model`，比如 `uni2`、`phikon`、`virchow2`
-- 有 UNI2 权限：填写 `hf_token` 或设置环境变量 `HF_TOKEN`
+
 
 改完以后直接运行：
 
