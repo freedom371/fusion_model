@@ -82,12 +82,12 @@ git lfs pull
 
 | 模型 | 权重路径 | 大小 |
 | --- | --- | --- |
-| CT 单模态（seed 1085） | `ct_model_Swin_tiny/output/ct_swin_tiny_slice_agg/checkpoints/best_model_seed1085.pt` | 106 MB |
-| 病理单模态（seed 2837） | `pathology_model/output/pathology_only/checkpoints/best_model_seed2837.pt` | 388 KB |
-| 三模态融合（seed 1583） | `fusion_model/output/cmt_cpg/checkpoints/best_model_seed1583.pt` | 107 MB |
-| 消融：临床-CT（seed 4977） | `fusion_ablation/output/clinical_ct/20261106_160432_454045_seed4977_best_model.pt` | 106 MB |
-| 消融：临床-病理（seed 2941） | `fusion_ablation/output/clinical_pathology/20261106_161058_267473_seed2941_best_model.pt` | 708 KB |
-| 消融：CT-病理（seed 3336） | `fusion_ablation/output/ct_pathology/20261106_154330_467644_seed3336_best_model.pt` | 107 MB |
+| CT 单模态 | `ct_model_Swin_tiny/output/ct_swin_tiny_slice_agg/checkpoints/best_model.pt` | 106 MB |
+| 病理单模态 | `pathology_model/output/pathology_only/checkpoints/best_model.pt` | 388 KB |
+| 三模态融合 | `fusion_model/output/cmt_cpg/checkpoints/best_model.pt` | 107 MB |
+| 消融：临床-CT | `fusion_ablation/output/clinical_ct/best_model.pt` | 106 MB |
+| 消融：临床-病理 | `fusion_ablation/output/clinical_pathology/best_model.pt` | 708 KB |
+| 消融：CT-病理 | `fusion_ablation/output/ct_pathology/best_model.pt` | 107 MB |
 
  
 
