@@ -1,0 +1,200 @@
+[
+  {
+    "variable": "Gender",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Age",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Smoke",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Alcohol",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Total protein",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Albumin",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Hemoglobin",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Platelet",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Neutrophil",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Lymphocyte",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Monocyte",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Size",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Morphology",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Margin",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Cystic necrosis",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Peritumoral invasion",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Bone destruction",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "CT",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Lymph node metastasis",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Lymph cystic necrosis",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "cT",
+    "kind": "categorical",
+    "reference": 1,
+    "fixed": false
+  },
+  {
+    "variable": "cN",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "cAJCC",
+    "kind": "categorical",
+    "reference": 1,
+    "fixed": false
+  },
+  {
+    "variable": "differentiated",
+    "kind": "categorical",
+    "reference": 3,
+    "fixed": false
+  },
+  {
+    "variable": "Lymph node metastasis_Path",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Lymph node positive count_Path",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Peritumoral invasion_Path",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": false
+  },
+  {
+    "variable": "Intravascular cancer thrombus",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "Perineural invasion",
+    "kind": "numeric",
+    "reference": null,
+    "fixed": false
+  },
+  {
+    "variable": "pT",
+    "kind": "categorical",
+    "reference": 1,
+    "fixed": true
+  },
+  {
+    "variable": "pN",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": true
+  },
+  {
+    "variable": "pAJCC",
+    "kind": "categorical",
+    "reference": 1,
+    "fixed": true
+  },
+  {
+    "variable": "Treatment",
+    "kind": "categorical",
+    "reference": 0,
+    "fixed": true
+  }
+]
