@@ -4,7 +4,7 @@
 
 | 模型 | 目录 | 输入 | 说明 |
 | --- | --- | --- | --- |
-| 临床模型 | [clin_model/](clin_model/) | 临床表格 | 候选特征 LASSO 筛选（train-only 10 折 CV，1-SE 规则）+ 多因素 logistic 重拟合 |
+| 临床模型 | [clin_model/](clin_model/) | 6 项临床变量 | 在训练队列中使用联合 L2/L1 惩罚逻辑回归筛选变量，按分层五折交叉验证的最小平均留出二项偏差选参 |
 | CT 单模态 | [ct_model_Swin_tiny/](ct_model_Swin_tiny/) | 3 切片 CT | Swin-Tiny（timm 预训练）+ CBAM + MLP 分类头 |
 | 病理单模态 | [pathology_model/](pathology_model/) | UNI2 特征 | `1536 → 512 → 128 → 32 → 1` MLP |
 | 三模态融合 | [fusion_model/](fusion_model/) | 临床 + CT + 病理 | CMT-CPG 跨模态 Transformer |
@@ -45,13 +45,22 @@ WSI 预处理另需 `lazyslide`、`openslide-python` 等，见 [feature_extracti
 
 ## 训练
 
-在项目根目录、`wsi` 环境中执行：
+从仓库根目录运行。复现临床变量筛选需要 Python 3.12.14 和有权访问的原始锁定工作簿。输入格式和分析设置见[临床变量筛选说明](clin_model/clinical_feature_selection/README.md)。
+
+```bash
+python -m pip install -r clin_model/clinical_feature_selection/requirements.txt
+python clin_model/clinical_feature_selection/run_selection.py --input /path/to/authorized_workbook.xlsx --output clinical_selection_results
+```
+
+`--output` 指定尚未创建的目录。筛选额外保留 PNI 和 LVI，两者与预设的 pT、pN、pAJCC 和 Treatment 一起作为 Clinical 和 RPC 的固定输入。
+
+下列模型训练命令在 `wsi` 环境中执行。运行 Clinical 模型训练脚本前，请按实际环境配置数据和输出路径。
 
 ```bash
 conda activate wsi
 
-# 临床模型：LASSO 筛选 + 多因素 logistic
-python clin_model/train_lasso_selection.py
+# 临床模型：使用固定的六项变量训练逻辑回归
+python clin_model/train_logistic_regression.py
 
 # CT 单模态
 cd ct_model_Swin_tiny && python train.py && cd ..
